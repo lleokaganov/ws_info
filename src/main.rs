@@ -57,10 +57,10 @@ const CMD_SUBSCRIBE: u8 = 0x40;
 const CMD_INTRODUCE: u8 = 0x46;
 
 const DEFAULT_SERVER_X_PUB: &str =
-    "4e8250d28b9b28836aadf6497535ef01056f19982d08ba4059b5c93537c80f06";
+    "0000000000000000000000000000000000000000000000000000000000000000";
 const DEFAULT_SERVER_ED_PUB: &str =
-    "b835840fd3aba7cc4519513f3bbcb1c35170f6aa97d97c16eabdb2e36710d003";
-const DEFAULT_WS_URL: &str = "wss://telefon.lleo.me/ws";
+    "0000000000000000000000000000000000000000000000000000000000000000";
+const DEFAULT_WS_URL: &str = "wss://your_server.com/ws";
 const DEFAULT_NICK: &str = "info.lleo";
 const DEFAULT_TIMEOUT_SECS: u64 = 20;
 
@@ -421,7 +421,7 @@ REQUIRED:
     --text \"<msg>\"       message to send.
 
 OPTIONS:
-    --url <wss url>      relay URL (default: wss://telefon.lleo.me/ws).
+    --url <wss url>      relay URL (default: wss://your_server.com/ws).
                          Env: WS_URL.
     --timeout-secs <N>   overall budget incl. reconnect (default: 20).
     --nick <name>        sender display name (default: \"info.lleo\").
